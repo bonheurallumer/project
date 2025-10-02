@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deposit Money</title>
+<style>
+    body {
+        font-family: 'Arial', sans-serif;
+        background: linear-gradient(to right, #6a11cb, #2575fc);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+    }
+
+    .deposit-form {
+        background: #fff;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        width: 350px;
+    }
+
+    .deposit-form h2 {
+        text-align: center;
+        margin-bottom: 25px;
+        color: #333;
+    }
+
+    .deposit-form label {
+        display: block;
+        margin-bottom: 5px;
+        color: #555;
+    }
+
+    .deposit-form input[type="text"],
+    .deposit-form input[type="number"] {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 20px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        box-sizing: border-box;
+        font-size: 16px;
+    }
+
+    .deposit-form button {
+        width: 48%;
+        padding: 10px;
+        font-size: 16px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition background: 0.3s;
+    }
+
+    .deposit-form button#save {
+        background: #2575fc;
+        color: #fff;
+        margin-right: 4%;
+    }
+
+    .deposit-form button#save:hover {
+        background: #1457c6;
+    }
+
+    .deposit-form button#cancel {
+        background: #ccc;
+        color: #333;
+    }
+
+    .deposit-form button#cancel:hover {
+        background: #999;
+    }
+</style>
+</head>
+<body>
+
+<div class="deposit-form">
+    <h2>Deposit </h2>
+    <form id="moneyForm">
+        <label for="account">Account Number</label>
+        <input type="text" id="account" placeholder="Enter account number" required>
+
+        <label for="amount">Amount</label>
+        <input type="number" id="amount" placeholder="Enter amount" required>
+
+        <div style="display: flex; justify-content: space-between;">
+            <button type="submit" id="save">Save</button>
+            <button type="button" id="cancel" onclick="resetForm()">Cancel</button>
+        </div>
+    </form>
+</div>
+
+<script>
+    function resetForm() {
+        document.getElementById('moneyForm').reset();
+    }
+
+    document.getElementById('moneyForm').addEventListener('submit', function(e){
+        e.preventDefault();
+        const account = document.getElementById('account').value;
+        const amount = document.getElementById('amount').value;
+        alert(`Deposited $${amount} to account ${account}`);
+        resetForm();
+    });
+</script>
+
+</body>
+</html>

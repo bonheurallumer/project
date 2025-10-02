@@ -1,0 +1,349 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restriction Marketing</title>
+    <!-- Font Awesome CDN for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <style>
+      /* Reset some default styles */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        background-color: #;
+        color: #333;\0}
+      /* Header styles */
+      header {
+        background-color: #2c3e50;
+        padding: 20px;
+        color: #fff;
+        text-align: center;
+      }
+
+      header h1 {
+        margin-bottom: 10px;
+        font-size: 2em;
+      }
+
+      nav {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+      }
+
+      nav a {
+        color: #ecf0f1;
+        text-decoration: none;
+        font-weight: bold;
+        padding: 8px 12px;
+        border-radius: 4px;
+        transition: background 0.3s, color 0.3s;
+      }
+
+      nav a:hover {
+        background-color: #34495e;
+        color: #fff;
+      }
+
+      /* Main Content Styles */
+      .content {
+        padding: 30px 20px;
+      }
+
+      /* Gallery Styles */
+      .gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+      }
+
+      .gallery-item {
+        position: relative;
+        background: #fff;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s;
+      }
+
+      .gallery-item:hover {
+        transform: translateY(-5px);
+      }
+
+      .gallery-item img {
+        width: 100%;
+        height: 30vh;
+        display: block;
+      }
+
+      .download-icon {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        background: rgba(44, 62, 80, 0.8);
+        padding: 8px;
+        border-radius: 50%;
+        color: #fff;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        transition: background 0.3s;
+      }
+
+      .download-icon:hover {
+        background: #2980b9;
+      }
+
+      /* Footer Styles */
+      footer {
+        background-color: black;
+        color: #fff;
+        padding: 40px 20px;
+      }
+
+      .footer-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+
+      .footer-column {
+        flex: 1;
+        min-width: 200px;
+      }
+
+      .footer h2, .footer h4 {
+        margin-bottom: 15px;
+      }
+
+      .footer ul {
+        list-style: none;
+      }
+
+      .footer ul li {
+        margin-bottom: 10px;
+      }
+
+      .footer ul li a {
+        color: #ecf0f1;
+        text-decoration: none;
+      }
+
+      .social-icons a {
+        display: inline-block;
+        margin-right: 10px;
+        transition: transform 0.3s;
+      }
+
+      .social-icons a:hover {
+        transform: scale(1.2);
+      }
+
+      /* Responsive adjustments */
+      @media(max-width: 768px){
+        .footer-container {
+          flex-direction: column;
+          align-items: center;
+        }
+      }
+
+      /* Custom section styles */
+      .div5 {
+        background-color: whitesmoke;
+        width: 100%;
+        min-height: 50vh;
+        padding: 20px;
+      }
+
+      .cont {
+        width: 20%;
+        height: 50vh;
+        display: inline-flex;
+        background: blue;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        align-items: center;
+        justify-content: center;
+      }
+
+      .cont img {
+        width: 100%;
+        height: 50vh;
+        margin-left: 0%;
+        margin-top: 0%;
+        display: inline;
+        object-fit: cover;
+      }
+      .cont{
+        margin: 0%;
+        width: 28%;
+        height: 50vh;
+        margin-left: 0%;
+        margin-top: -1%;
+      }
+
+      /* Additional styles for footer image and text */
+      .firfooter {
+        margin-top: -5%;
+        background-color: rgba(0, 0, 0, 0.1);
+        width: 100%;
+        min-height: 30vh;
+        display: flex;
+        align-items: center;
+        padding: 20px;
+        box-shadow: inset 0 0 10px rgba(0,0,0,0.1);
+      }
+
+      .firfooter img {
+        width: 40%;
+        height: 35vh;
+        object-fit: cover;
+      }
+
+      .firfooter h1 {
+        color: black;
+        width: 50%;
+        font-size: 24px;
+        margin-left: 3%;
+      }
+      .footer-column .admin{
+      background-color: white;
+      width: 18%;
+      height: 15vh;
+      border-radius: 46%;
+      margin-left: 0%;
+      margin-top: 4%;
+      }
+      .footer-column .admin img{
+        background-color: white;
+      width: 100%;
+      height: 15vh;
+      margin-left: 0%;
+      border-radius:46%;
+      }
+    </style>
+  </head>
+  <body>
+    <form action="new.php"method="POST">
+
+  <header>
+    <h1>WELCOME TO YOUR RESTRICTION MARKETING</h1>
+    <nav>
+      <a href="{{ url('/register') }}">Home</a>
+       <a href="man.html">save</a>
+      <a href="service.html">Service</a>
+      <a href="login.html">login</a>
+      
+    </nav>
+  </header>
+
+  <main class="content">
+    <!-- Image Gallery -->
+    <section class="gallery">
+      <div class="gallery-item">
+        <img src="photos/pexels-pixabay-56007.jpg" alt="Image 1" />
+          <h2>download</h2>
+          <i class="fas fa-download"></i>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="photos/pexels-ash-craig-122861-376464.jpg" alt="Image 2" />
+        <div class="download-icon" title="Download">
+          <h2>download</h2>
+          <i class="fas fa-download"></i>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="photos/friuts.jpg" alt="Image 3" />
+      </div>
+      <div class="gallery-item">
+        <img src="photos/pexels-ash-craig-122861-376464.jpg" alt="Image 4" />
+        <div class="download-icon" title="Download">
+          <h2>download</h2>
+          <i class="fas fa-download"></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- Custom Image Section -->
+    <div class="div5">
+      <div class="cont">
+        <img src="photos/pexels-heftiba-940302 (1).jpg" alt="Sample Image 1" />
+      </div>
+      <div class="download-icon" title="Download">
+        <h2>download</h2>
+        <i class="fas fa-download"></i>
+      </div>
+      <div class="cont">
+        <img src="photos/pexels-thought-catalog-317580-2228553.jpg" alt="Sample Image 2" />
+      </div>
+      <div class="cont">
+        <img src="photos/pexels-pixabay-56007.jpg" alt="Sample Image 3" />
+          <div class="download-icon" title="Download"></div>
+      </div>
+    
+      </div>
+    </div>
+
+    <!-- Additional Images Section -->
+    <section style="margin-top:40px; display:flex; gap:20px; justify-content:center; flex-wrap:wrap;">
+      <!-- Add more images here if needed -->
+    </section>
+
+    <!-- Footer Image and Text -->
+    <div class="firfooter">
+      <img src="photos/pexels-ella-olsson-572949-1640777.jpg.crdownload" alt="" />
+      <h1>
+        restriction Marketing business plan online and will get good service. Same one will come to this website and also we have support. We wanted advertisement.
+      </h1>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-column">
+        <h2>CompanyName</h2>
+        <p>&copy; Name of restriction CompanyName.</p>
+        <div class="admin">
+  <img src="photos/pc.jpg" alt="">
+        </div>
+      </div>
+      <div class="footer-column">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="">Home</a></li>
+          <li><a href="test.html">About</a></li>
+          <li><a href="new.php">Services</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+        
+      </div>
+      <div class="footer-column">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="https://www.facebook.com/izinaryapageyawe" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fa fa-music"></i></a>
+        </div>
+        <p>Sura Facebook Page yacu</p>
+      
+      </div>
+    </div>
+  </footer>
+
+  </body>
+  </html>     
